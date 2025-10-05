@@ -1,16 +1,9 @@
-# Nuèlgraphy Website
-A minimal portfolio site built for **Nuèlgraphy — Own the Frame.**
+# Nuèlgraphy Drop-in Portfolio Site
+A GitHub-ready portfolio site with automatic gallery loading.
 
-## 🌍 Live Link
-Once published on GitHub Pages, visit:  
-👉 [https://nuelsneh.github.io/nuelgraphy/](https://nuelsneh.github.io/nuelgraphy/)
+## How to Update Portfolio
+1. Place new images in `assets/img/portfolio/`
+2. Add filenames to `assets/js/gallery.js` array if needed
+3. Commit & push → site updates automatically
 
-## 🪄 How to Publish
-1. Go to GitHub → Create a **new repository** named `nuelgraphy`
-2. Click **Add file → Upload files**
-3. Upload *all the files and folders* from this ZIP (not the parent folder itself)
-4. Go to **Settings → Pages** → set source to `main / (root)` → Save
-5. Wait 1 minute, then visit your live link above 🎉
-
----
 © Nuèlgraphy — A Nuel.verse Brand
